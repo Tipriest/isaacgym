@@ -152,7 +152,7 @@ loaded_assets = []
 for asset in asset_files:
     print("Loading asset '%s' from '%s'" % (asset, asset_root))
 
-    current_asset = gym.load_asset(sim, assebt_root, asset)
+    current_asset = gym.load_asset(sim, asset_root, asset)
 
     if current_asset is None:
         print("*** Failed to load asset '%s'" % (asset, asset_root))
